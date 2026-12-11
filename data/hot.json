@@ -1,75 +1,75 @@
 {
- "fetched_at": "2026-12-10T16:08:18.311Z",
+ "fetched_at": "2026-12-11T17:21:22.738Z",
  "items": [
   {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-   "tokens7d": 79900000000000,
-   "display": "79.9T tokens"
+   "tokens7d": 79700000000000,
+   "display": "79.7T tokens"
   },
   {
    "name": "Z.ai: GLM 5.3 Flash",
-   "tokens7d": 15600000000000,
-   "display": "15.6T tokens"
+   "tokens7d": 15500000000000,
+   "display": "15.5T tokens"
   },
   {
-   "name": "83% off",
-   "tokens7d": 13900000000000,
-   "display": "13.9T tokens"
+   "name": "DeepSeek: DeepSeek V4.1 Flash",
+   "tokens7d": 14000000000000,
+   "display": "14T tokens"
   },
   {
    "name": "Anthropic: Claude Opus 5.5",
-   "tokens7d": 12000000000000,
-   "display": "12T tokens"
+   "tokens7d": 12300000000000,
+   "display": "12.3T tokens"
   },
   {
    "name": "OpenAI: GPT-6 Luna",
-   "tokens7d": 8779999999999.999,
-   "display": "8.78T tokens"
+   "tokens7d": 8870000000000,
+   "display": "8.87T tokens"
   },
   {
    "name": "Tencent: Hy4 flash",
-   "tokens7d": 8590000000000,
-   "display": "8.59T tokens"
+   "tokens7d": 8430000000000,
+   "display": "8.43T tokens"
   },
   {
    "name": "MoonshotAI: Kimi K3.1 Pro",
-   "tokens7d": 7730000000000,
-   "display": "7.73T tokens"
+   "tokens7d": 8140000000000.001,
+   "display": "8.14T tokens"
+  },
+  {
+   "name": "Meta: Muse Ember 1.1 (free)",
+   "tokens7d": 6470000000000,
+   "display": "6.47T tokens"
   },
   {
    "name": "MiniMax: MiniMax M3.1 Flash",
-   "tokens7d": 4850000000000,
-   "display": "4.85T tokens"
+   "tokens7d": 4920000000000,
+   "display": "4.92T tokens"
   },
   {
    "name": "NVIDIA: Nemotron 3 Ultra (free)",
-   "tokens7d": 4810000000000,
-   "display": "4.81T tokens"
+   "tokens7d": 4730000000000,
+   "display": "4.73T tokens"
   },
   {
    "name": "10% off",
-   "tokens7d": 4219999999999.9995,
-   "display": "4.22T tokens"
+   "tokens7d": 4450000000000,
+   "display": "4.45T tokens"
   },
   {
    "name": "Anthropic: Claude Haiku 5.5",
-   "tokens7d": 3890000000000,
-   "display": "3.89T tokens"
+   "tokens7d": 3950000000000,
+   "display": "3.95T tokens"
   },
   {
    "name": "Google: Gemini 4 Neon",
-   "tokens7d": 3660000000000,
-   "display": "3.66T tokens"
+   "tokens7d": 3670000000000,
+   "display": "3.67T tokens"
   },
   {
    "name": "Meta: Muse Spark 1.3 Contributor",
-   "tokens7d": 3640000000000,
-   "display": "3.64T tokens"
-  },
-  {
-   "name": "Z.ai: GLM 5.3",
-   "tokens7d": 3490000000000,
-   "display": "3.49T tokens"
+   "tokens7d": 3650000000000,
+   "display": "3.65T tokens"
   }
  ]
 }
