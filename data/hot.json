@@ -1,75 +1,75 @@
 {
- "fetched_at": "2026-12-15T20:59:53.385Z",
+ "fetched_at": "2026-12-16T12:59:29.060Z",
  "items": [
   {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-   "tokens7d": 94200000000000,
-   "display": "94.2T tokens"
-  },
-  {
-   "name": "Meta: Muse Ember 1.1 (free)",
-   "tokens7d": 22200000000000,
-   "display": "22.2T tokens"
-  },
-  {
-   "name": "Z.ai: GLM 5.3 Flash",
-   "tokens7d": 15900000000000,
-   "display": "15.9T tokens"
-  },
-  {
-   "name": "DeepSeek: DeepSeek V4.1 Flash",
-   "tokens7d": 14000000000000,
-   "display": "14T tokens"
-  },
-  {
-   "name": "Anthropic: Claude Opus 5.5",
-   "tokens7d": 12500000000000,
-   "display": "12.5T tokens"
+   "tokens7d": 88200000000000,
+   "display": "88.2T tokens"
   },
   {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-   "tokens7d": 10800000000000,
-   "display": "10.8T tokens"
+   "tokens7d": 21400000000000,
+   "display": "21.4T tokens"
+  },
+  {
+   "name": "Z.ai: GLM 5.3 Flash",
+   "tokens7d": 14300000000000,
+   "display": "14.3T tokens"
+  },
+  {
+   "name": "DeepSeek: DeepSeek V4.1 Flash",
+   "tokens7d": 13300000000000,
+   "display": "13.3T tokens"
+  },
+  {
+   "name": "Anthropic: Claude Opus 5.5",
+   "tokens7d": 11500000000000,
+   "display": "11.5T tokens"
   },
   {
    "name": "OpenAI: GPT-6 Luna",
-   "tokens7d": 9860000000000,
-   "display": "9.86T tokens"
+   "tokens7d": 9370000000000,
+   "display": "9.37T tokens"
   },
   {
    "name": "MoonshotAI: Kimi K3.1 Pro",
-   "tokens7d": 9010000000000,
-   "display": "9.01T tokens"
+   "tokens7d": 7910000000000,
+   "display": "7.91T tokens"
   },
   {
    "name": "Tencent: Hy4 flash",
-   "tokens7d": 8070000000000,
-   "display": "8.07T tokens"
-  },
-  {
-   "name": "MiniMax: MiniMax M3.1 Flash",
-   "tokens7d": 4560000000000,
-   "display": "4.56T tokens"
-  },
-  {
-   "name": "NVIDIA: Nemotron 3 Ultra (free)",
-   "tokens7d": 3970000000000,
-   "display": "3.97T tokens"
-  },
-  {
-   "name": "Anthropic: Claude Haiku 5.5",
-   "tokens7d": 3930000000000,
-   "display": "3.93T tokens"
+   "tokens7d": 7420000000000,
+   "display": "7.42T tokens"
   },
   {
    "name": "TypeSafe: Jev 1.13",
-   "tokens7d": 3900000000000,
-   "display": "3.9T tokens"
+   "tokens7d": 4570000000000,
+   "display": "4.57T tokens"
+  },
+  {
+   "name": "MiniMax: MiniMax M3.1 Flash",
+   "tokens7d": 4240000000000,
+   "display": "4.24T tokens"
+  },
+  {
+   "name": "NVIDIA: Nemotron 3 Ultra (free)",
+   "tokens7d": 3750000000000,
+   "display": "3.75T tokens"
+  },
+  {
+   "name": "Anthropic: Claude Haiku 5.5",
+   "tokens7d": 3680000000000,
+   "display": "3.68T tokens"
   },
   {
    "name": "Anthropic: Claude Sonnet 5.5",
-   "tokens7d": 3840000000000,
-   "display": "3.84T tokens"
+   "tokens7d": 3660000000000,
+   "display": "3.66T tokens"
+  },
+  {
+   "name": "70% off",
+   "tokens7d": 3630000000000,
+   "display": "3.63T tokens"
   }
  ]
 }
