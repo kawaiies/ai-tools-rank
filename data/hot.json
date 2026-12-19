@@ -1,68 +1,68 @@
 {
- "fetched_at": "2026-12-18T07:31:25.481Z",
+ "fetched_at": "2026-12-19T07:12:34.253Z",
  "items": [
   {
-   "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-   "tokens7d": 77000000000000,
-   "display": "77T tokens"
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "tokens7d": 88700000000000,
+   "display": "88.7T tokens"
   },
   {
-   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-   "tokens7d": 71900000000000,
-   "display": "71.9T tokens"
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "tokens7d": 68200000000000,
+   "display": "68.2T tokens"
   },
   {
    "name": "DeepSeek: DeepSeek V4.1 Flash",
-   "tokens7d": 12500000000000,
-   "display": "12.5T tokens"
-  },
-  {
-   "name": "Z.ai: GLM 5.3 Flash",
    "tokens7d": 12000000000000,
    "display": "12T tokens"
   },
   {
+   "name": "Z.ai: GLM 5.3 Flash",
+   "tokens7d": 10900000000000,
+   "display": "10.9T tokens"
+  },
+  {
    "name": "Anthropic: Claude Opus 5.5",
-   "tokens7d": 10100000000000,
-   "display": "10.1T tokens"
+   "tokens7d": 9760000000000,
+   "display": "9.76T tokens"
   },
   {
    "name": "OpenAI: GPT-6 Luna",
-   "tokens7d": 9000000000000,
-   "display": "9T tokens"
+   "tokens7d": 8940000000000,
+   "display": "8.94T tokens"
   },
   {
    "name": "Tencent: Hy4 flash",
-   "tokens7d": 6750000000000,
-   "display": "6.75T tokens"
+   "tokens7d": 6590000000000,
+   "display": "6.59T tokens"
   },
   {
    "name": "MoonshotAI: Kimi K3.1 Pro",
-   "tokens7d": 6150000000000,
-   "display": "6.15T tokens"
+   "tokens7d": 5700000000000,
+   "display": "5.7T tokens"
   },
   {
    "name": "TypeSafe: Jev 1.13",
-   "tokens7d": 4490000000000,
-   "display": "4.49T tokens"
+   "tokens7d": 4420000000000,
+   "display": "4.42T tokens"
   },
   {
    "name": "70% off",
-   "tokens7d": 3890000000000,
-   "display": "3.89T tokens"
-  },
-  {
-   "name": "MiniMax: MiniMax M3.1 Flash",
-   "tokens7d": 3740000000000,
-   "display": "3.74T tokens"
-  },
-  {
-   "name": "NVIDIA: Nemotron 3 Ultra (free)",
-   "tokens7d": 3650000000000,
-   "display": "3.65T tokens"
+   "tokens7d": 4120000000000,
+   "display": "4.12T tokens"
   },
   {
    "name": "Z.ai: GLM 5.4",
+   "tokens7d": 3690000000000,
+   "display": "3.69T tokens"
+  },
+  {
+   "name": "MiniMax: MiniMax M3.1 Flash",
+   "tokens7d": 3610000000000,
+   "display": "3.61T tokens"
+  },
+  {
+   "name": "NVIDIA: Nemotron 3 Ultra (free)",
    "tokens7d": 3590000000000,
    "display": "3.59T tokens"
   }
