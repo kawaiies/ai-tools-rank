@@ -1,15 +1,15 @@
 {
- "fetched_at": "2026-12-21T08:04:34.443Z",
+ "fetched_at": "2026-12-22T08:10:39.769Z",
  "items": [
   {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-   "tokens7d": 114000000000000,
-   "display": "114T tokens"
+   "tokens7d": 125000000000000,
+   "display": "125T tokens"
   },
   {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-   "tokens7d": 52200000000000,
-   "display": "52.2T tokens"
+   "tokens7d": 45500000000000,
+   "display": "45.5T tokens"
   },
   {
    "name": "DeepSeek: DeepSeek V4.1 Flash",
@@ -17,59 +17,59 @@
    "display": "12.1T tokens"
   },
   {
-   "name": "Z.ai: GLM 5.3 Flash",
-   "tokens7d": 9410000000000,
-   "display": "9.41T tokens"
+   "name": "Anthropic: Claude Opus 5.5",
+   "tokens7d": 8890000000000,
+   "display": "8.89T tokens"
   },
   {
-   "name": "Anthropic: Claude Opus 5.5",
-   "tokens7d": 9150000000000,
-   "display": "9.15T tokens"
+   "name": "Z.ai: GLM 5.3 Flash",
+   "tokens7d": 8730000000000,
+   "display": "8.73T tokens"
   },
   {
    "name": "OpenAI: GPT-6 Luna",
-   "tokens7d": 8699999999999.999,
-   "display": "8.7T tokens"
+   "tokens7d": 8550000000000.001,
+   "display": "8.55T tokens"
   },
   {
-   "name": "Tencent: Hy4 flash",
-   "tokens7d": 6730000000000,
-   "display": "6.73T tokens"
+   "name": "75% off",
+   "tokens7d": 6660000000000,
+   "display": "6.66T tokens"
   },
   {
    "name": "MoonshotAI: Kimi K3.1 Pro",
-   "tokens7d": 4980000000000,
-   "display": "4.98T tokens"
+   "tokens7d": 5000000000000,
+   "display": "5T tokens"
   },
   {
    "name": "70% off",
-   "tokens7d": 4700000000000,
-   "display": "4.7T tokens"
-  },
-  {
-   "name": "TypeSafe: Jev 1.13",
-   "tokens7d": 4360000000000.0005,
-   "display": "4.36T tokens"
+   "tokens7d": 4940000000000,
+   "display": "4.94T tokens"
   },
   {
    "name": "Meta: Muse Ember 1.1",
-   "tokens7d": 3960000000000,
-   "display": "3.96T tokens"
+   "tokens7d": 4920000000000,
+   "display": "4.92T tokens"
+  },
+  {
+   "name": "TypeSafe: Jev 1.13",
+   "tokens7d": 4400000000000,
+   "display": "4.4T tokens"
   },
   {
    "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
-   "tokens7d": 3860000000000,
-   "display": "3.86T tokens"
-  },
-  {
-   "name": "TypeSafe: Jev 1.14",
-   "tokens7d": 3780000000000,
-   "display": "3.78T tokens"
+   "tokens7d": 4219999999999.9995,
+   "display": "4.22T tokens"
   },
   {
    "name": "Z.ai: GLM 5.4",
-   "tokens7d": 3730000000000,
-   "display": "3.73T tokens"
+   "tokens7d": 3660000000000,
+   "display": "3.66T tokens"
+  },
+  {
+   "name": "TypeSafe: Jev 1.14",
+   "tokens7d": 3620000000000,
+   "display": "3.62T tokens"
   }
  ]
 }
