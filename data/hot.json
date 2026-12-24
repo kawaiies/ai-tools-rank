@@ -1,75 +1,75 @@
 {
- "fetched_at": "2026-12-23T08:01:20.141Z",
+ "fetched_at": "2026-12-24T08:01:35.746Z",
  "items": [
   {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-   "tokens7d": 136000000000000,
-   "display": "136T tokens"
+   "tokens7d": 129000000000000,
+   "display": "129T tokens"
   },
   {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-   "tokens7d": 40900000000000,
-   "display": "40.9T tokens"
+   "tokens7d": 38400000000000,
+   "display": "38.4T tokens"
   },
   {
    "name": "DeepSeek: DeepSeek V4.1 Flash",
-   "tokens7d": 11900000000000,
-   "display": "11.9T tokens"
+   "tokens7d": 11800000000000,
+   "display": "11.8T tokens"
   },
   {
    "name": "OpenAI: GPT-6 Luna",
-   "tokens7d": 8430000000000,
-   "display": "8.43T tokens"
+   "tokens7d": 8170000000000,
+   "display": "8.17T tokens"
   },
   {
    "name": "Anthropic: Claude Opus 5.5",
-   "tokens7d": 8260000000000,
-   "display": "8.26T tokens"
+   "tokens7d": 7720000000000,
+   "display": "7.72T tokens"
   },
   {
    "name": "Z.ai: GLM 5.3 Flash",
-   "tokens7d": 8060000000000.001,
-   "display": "8.06T tokens"
+   "tokens7d": 7640000000000,
+   "display": "7.64T tokens"
   },
   {
-   "name": "75% off",
-   "tokens7d": 6660000000000,
-   "display": "6.66T tokens"
+   "name": "Tencent: Hy4 flash",
+   "tokens7d": 6700000000000,
+   "display": "6.7T tokens"
   },
   {
    "name": "Meta: Muse Ember 1.1",
-   "tokens7d": 5880000000000,
-   "display": "5.88T tokens"
-  },
-  {
-   "name": "70% off",
-   "tokens7d": 5080000000000,
-   "display": "5.08T tokens"
+   "tokens7d": 6440000000000,
+   "display": "6.44T tokens"
   },
   {
    "name": "MoonshotAI: Kimi K3.1 Pro",
-   "tokens7d": 4980000000000,
-   "display": "4.98T tokens"
+   "tokens7d": 5190000000000,
+   "display": "5.19T tokens"
+  },
+  {
+   "name": "70% off",
+   "tokens7d": 5190000000000,
+   "display": "5.19T tokens"
   },
   {
    "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
-   "tokens7d": 4389999999999.9995,
-   "display": "4.39T tokens"
+   "tokens7d": 4250000000000,
+   "display": "4.25T tokens"
   },
   {
-   "name": "TypeSafe: Jev 1.13",
-   "tokens7d": 3850000000000,
-   "display": "3.85T tokens"
+   "name": "Anthropic: Claude Haiku 5.5",
+   "tokens7d": 3370000000000,
+   "display": "3.37T tokens"
   },
   {
    "name": "TypeSafe: Jev 1.14",
-   "tokens7d": 3450000000000,
-   "display": "3.45T tokens"
+   "tokens7d": 3280000000000,
+   "display": "3.28T tokens"
   },
   {
-   "name": "Z.ai: GLM 5.4",
-   "tokens7d": 3440000000000,
-   "display": "3.44T tokens"
+   "name": "Google: Gemini 4 Neon",
+   "tokens7d": 3260000000000,
+   "display": "3.26T tokens"
   }
  ]
 }
