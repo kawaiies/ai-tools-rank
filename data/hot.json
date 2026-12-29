@@ -1,75 +1,75 @@
 {
- "fetched_at": "2026-12-28T09:01:03.665Z",
+ "fetched_at": "2026-12-29T08:57:07.043Z",
  "items": [
   {
-   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-   "tokens7d": 124000000000000,
-   "display": "124T tokens"
+   "name": "90% off",
+   "tokens7d": 130000000000000,
+   "display": "130T tokens"
   },
   {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-   "tokens7d": 30400000000000,
-   "display": "30.4T tokens"
+   "tokens7d": 28900000000000,
+   "display": "28.9T tokens"
   },
   {
    "name": "50% off",
-   "tokens7d": 16700000000000,
-   "display": "16.7T tokens"
+   "tokens7d": 20300000000000,
+   "display": "20.3T tokens"
   },
   {
    "name": "DeepSeek: DeepSeek V4.1 Flash",
-   "tokens7d": 10800000000000,
-   "display": "10.8T tokens"
+   "tokens7d": 10400000000000,
+   "display": "10.4T tokens"
   },
   {
    "name": "OpenAI: GPT-6 Luna",
-   "tokens7d": 7950000000000,
-   "display": "7.95T tokens"
+   "tokens7d": 7850000000000,
+   "display": "7.85T tokens"
   },
   {
    "name": "Z.ai: GLM 5.3 Flash",
-   "tokens7d": 6840000000000,
-   "display": "6.84T tokens"
+   "tokens7d": 6940000000000,
+   "display": "6.94T tokens"
   },
   {
    "name": "Meta: Muse Ember 1.1",
-   "tokens7d": 6780000000000,
-   "display": "6.78T tokens"
-  },
-  {
-   "name": "70% off",
-   "tokens7d": 5500000000000,
-   "display": "5.5T tokens"
+   "tokens7d": 6530000000000,
+   "display": "6.53T tokens"
   },
   {
    "name": "MoonshotAI: Kimi K3.1 Pro",
-   "tokens7d": 5440000000000,
-   "display": "5.44T tokens"
+   "tokens7d": 6100000000000,
+   "display": "6.1T tokens"
+  },
+  {
+   "name": "70% off",
+   "tokens7d": 5730000000000,
+   "display": "5.73T tokens"
   },
   {
    "name": "Anthropic: Claude Opus 5.5",
-   "tokens7d": 5150000000000,
-   "display": "5.15T tokens"
+   "tokens7d": 4790000000000,
+   "display": "4.79T tokens"
   },
   {
    "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
-   "tokens7d": 3720000000000,
-   "display": "3.72T tokens"
+   "tokens7d": 3580000000000,
+   "display": "3.58T tokens"
   },
   {
-   "name": "Tencent: Hy4 flash",
-   "tokens7d": 3520000000000,
-   "display": "3.52T tokens"
-  },
-  {
-   "name": "DeepSeek: DeepSeek Flash Latest",
-   "tokens7d": 3360000000000,
-   "display": "3.36T tokens"
+   "name": "90% off",
+   "tokens7d": 3420000000000,
+   "display": "3.42T tokens"
   },
   {
    "name": "50% off",
-   "tokens7d": 3190000000000,
-   "display": "3.19T tokens"
+   "tokens7d": 3280000000000,
+   "display": "3.28T tokens"
+  },
+  {
+   "name": "Anthropic: Claude Haiku 5.5",
+   "tokens7d": 2980000000000,
+   "display": "2.98T tokens"
   }
  ]
 }
