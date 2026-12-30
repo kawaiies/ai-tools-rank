@@ -1,75 +1,75 @@
 {
- "fetched_at": "2026-12-29T08:57:07.043Z",
+ "fetched_at": "2026-12-30T08:49:08.078Z",
  "items": [
   {
-   "name": "90% off",
-   "tokens7d": 130000000000000,
-   "display": "130T tokens"
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "tokens7d": 128000000000000,
+   "display": "128T tokens"
   },
   {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-   "tokens7d": 28900000000000,
-   "display": "28.9T tokens"
+   "tokens7d": 28300000000000,
+   "display": "28.3T tokens"
   },
   {
    "name": "50% off",
-   "tokens7d": 20300000000000,
-   "display": "20.3T tokens"
+   "tokens7d": 23600000000000,
+   "display": "23.6T tokens"
   },
   {
    "name": "DeepSeek: DeepSeek V4.1 Flash",
-   "tokens7d": 10400000000000,
-   "display": "10.4T tokens"
+   "tokens7d": 9990000000000,
+   "display": "9.99T tokens"
   },
   {
    "name": "OpenAI: GPT-6 Luna",
-   "tokens7d": 7850000000000,
-   "display": "7.85T tokens"
+   "tokens7d": 7600000000000,
+   "display": "7.6T tokens"
   },
   {
    "name": "Z.ai: GLM 5.3 Flash",
-   "tokens7d": 6940000000000,
-   "display": "6.94T tokens"
-  },
-  {
-   "name": "Meta: Muse Ember 1.1",
-   "tokens7d": 6530000000000,
-   "display": "6.53T tokens"
-  },
-  {
-   "name": "MoonshotAI: Kimi K3.1 Pro",
-   "tokens7d": 6100000000000,
-   "display": "6.1T tokens"
+   "tokens7d": 6860000000000,
+   "display": "6.86T tokens"
   },
   {
    "name": "70% off",
-   "tokens7d": 5730000000000,
-   "display": "5.73T tokens"
+   "tokens7d": 6160000000000,
+   "display": "6.16T tokens"
+  },
+  {
+   "name": "Meta: Muse Ember 1.1",
+   "tokens7d": 6130000000000,
+   "display": "6.13T tokens"
+  },
+  {
+   "name": "MoonshotAI: Kimi K3.1 Pro",
+   "tokens7d": 6090000000000,
+   "display": "6.09T tokens"
   },
   {
    "name": "Anthropic: Claude Opus 5.5",
-   "tokens7d": 4790000000000,
-   "display": "4.79T tokens"
+   "tokens7d": 4430000000000,
+   "display": "4.43T tokens"
+  },
+  {
+   "name": "MiniMax: MiniMax M4",
+   "tokens7d": 3920000000000,
+   "display": "3.92T tokens"
   },
   {
    "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
-   "tokens7d": 3580000000000,
-   "display": "3.58T tokens"
+   "tokens7d": 3470000000000,
+   "display": "3.47T tokens"
   },
   {
-   "name": "90% off",
-   "tokens7d": 3420000000000,
-   "display": "3.42T tokens"
+   "name": "DeepSeek: DeepSeek Flash Latest",
+   "tokens7d": 3470000000000,
+   "display": "3.47T tokens"
   },
   {
    "name": "50% off",
-   "tokens7d": 3280000000000,
-   "display": "3.28T tokens"
-  },
-  {
-   "name": "Anthropic: Claude Haiku 5.5",
-   "tokens7d": 2980000000000,
-   "display": "2.98T tokens"
+   "tokens7d": 3400000000000,
+   "display": "3.4T tokens"
   }
  ]
 }
