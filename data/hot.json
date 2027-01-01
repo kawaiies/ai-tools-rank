@@ -1,75 +1,75 @@
 {
- "fetched_at": "2026-12-31T08:47:37.629Z",
+ "fetched_at": "2027-01-01T09:01:09.608Z",
  "items": [
   {
-   "name": "85% off",
-   "tokens7d": 132000000000000,
-   "display": "132T tokens"
+   "name": "80% off",
+   "tokens7d": 134000000000000,
+   "display": "134T tokens"
   },
   {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-   "tokens7d": 28100000000000,
-   "display": "28.1T tokens"
+   "tokens7d": 27300000000000,
+   "display": "27.3T tokens"
   },
   {
    "name": "50% off",
-   "tokens7d": 26700000000000,
-   "display": "26.7T tokens"
+   "tokens7d": 26300000000000,
+   "display": "26.3T tokens"
   },
   {
    "name": "DeepSeek: DeepSeek V4.1 Flash",
-   "tokens7d": 9700000000000,
-   "display": "9.7T tokens"
-  },
-  {
-   "name": "OpenAI: GPT-6 Luna",
-   "tokens7d": 7400000000000,
-   "display": "7.4T tokens"
-  },
-  {
-   "name": "Z.ai: GLM 5.3 Flash",
-   "tokens7d": 6850000000000,
-   "display": "6.85T tokens"
+   "tokens7d": 9260000000000,
+   "display": "9.26T tokens"
   },
   {
    "name": "70% off",
-   "tokens7d": 6690000000000,
-   "display": "6.69T tokens"
+   "tokens7d": 7190000000000,
+   "display": "7.19T tokens"
+  },
+  {
+   "name": "OpenAI: GPT-6 Luna",
+   "tokens7d": 7180000000000,
+   "display": "7.18T tokens"
+  },
+  {
+   "name": "Z.ai: GLM 5.3 Flash",
+   "tokens7d": 6970000000000,
+   "display": "6.97T tokens"
   },
   {
    "name": "MoonshotAI: Kimi K3.1 Pro",
-   "tokens7d": 6100000000000,
-   "display": "6.1T tokens"
+   "tokens7d": 5910000000000,
+   "display": "5.91T tokens"
   },
   {
    "name": "Meta: Muse Ember 1.1",
-   "tokens7d": 5810000000000,
-   "display": "5.81T tokens"
+   "tokens7d": 5410000000000,
+   "display": "5.41T tokens"
   },
   {
    "name": "MiniMax: MiniMax M4",
-   "tokens7d": 4680000000000,
-   "display": "4.68T tokens"
+   "tokens7d": 5200000000000,
+   "display": "5.2T tokens"
   },
   {
    "name": "Anthropic: Claude Opus 5.5",
-   "tokens7d": 4250000000000,
-   "display": "4.25T tokens"
+   "tokens7d": 4210000000000,
+   "display": "4.21T tokens"
   },
   {
    "name": "50% off",
-   "tokens7d": 3800000000000,
-   "display": "3.8T tokens"
+   "tokens7d": 3970000000000,
+   "display": "3.97T tokens"
   },
   {
-   "name": "85% off",
-   "tokens7d": 3460000000000,
-   "display": "3.46T tokens"
+   "name": "80% off",
+   "tokens7d": 3360000000000,
+   "display": "3.36T tokens"
   },
   {
-   "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
-   "tokens7d": 3420000000000,
-   "display": "3.42T tokens"
+   "name": "MoonshotAI: Kimi K3.2 Flash",
+   "tokens7d": 3340000000000,
+   "display": "3.34T tokens"
   }
  ]
 }
