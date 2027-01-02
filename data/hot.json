@@ -1,10 +1,10 @@
 {
- "fetched_at": "2027-01-01T09:01:09.608Z",
+ "fetched_at": "2027-01-02T08:40:28.712Z",
  "items": [
   {
-   "name": "80% off",
-   "tokens7d": 134000000000000,
-   "display": "134T tokens"
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "tokens7d": 133000000000000,
+   "display": "133T tokens"
   },
   {
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
@@ -13,63 +13,63 @@
   },
   {
    "name": "50% off",
-   "tokens7d": 26300000000000,
-   "display": "26.3T tokens"
+   "tokens7d": 24800000000000,
+   "display": "24.8T tokens"
   },
   {
    "name": "DeepSeek: DeepSeek V4.1 Flash",
-   "tokens7d": 9260000000000,
-   "display": "9.26T tokens"
+   "tokens7d": 8870000000000,
+   "display": "8.87T tokens"
   },
   {
    "name": "70% off",
-   "tokens7d": 7190000000000,
-   "display": "7.19T tokens"
+   "tokens7d": 7860000000000,
+   "display": "7.86T tokens"
   },
   {
    "name": "OpenAI: GPT-6 Luna",
-   "tokens7d": 7180000000000,
-   "display": "7.18T tokens"
+   "tokens7d": 6990000000000,
+   "display": "6.99T tokens"
   },
   {
    "name": "Z.ai: GLM 5.3 Flash",
-   "tokens7d": 6970000000000,
-   "display": "6.97T tokens"
+   "tokens7d": 6890000000000,
+   "display": "6.89T tokens"
   },
   {
    "name": "MoonshotAI: Kimi K3.1 Pro",
-   "tokens7d": 5910000000000,
-   "display": "5.91T tokens"
-  },
-  {
-   "name": "Meta: Muse Ember 1.1",
-   "tokens7d": 5410000000000,
-   "display": "5.41T tokens"
+   "tokens7d": 5850000000000,
+   "display": "5.85T tokens"
   },
   {
    "name": "MiniMax: MiniMax M4",
-   "tokens7d": 5200000000000,
-   "display": "5.2T tokens"
+   "tokens7d": 5630000000000,
+   "display": "5.63T tokens"
+  },
+  {
+   "name": "Meta: Muse Ember 1.1",
+   "tokens7d": 5070000000000,
+   "display": "5.07T tokens"
   },
   {
    "name": "Anthropic: Claude Opus 5.5",
-   "tokens7d": 4210000000000,
-   "display": "4.21T tokens"
-  },
-  {
-   "name": "50% off",
-   "tokens7d": 3970000000000,
-   "display": "3.97T tokens"
-  },
-  {
-   "name": "80% off",
-   "tokens7d": 3360000000000,
-   "display": "3.36T tokens"
+   "tokens7d": 4230000000000.0005,
+   "display": "4.23T tokens"
   },
   {
    "name": "MoonshotAI: Kimi K3.2 Flash",
-   "tokens7d": 3340000000000,
-   "display": "3.34T tokens"
+   "tokens7d": 4120000000000,
+   "display": "4.12T tokens"
+  },
+  {
+   "name": "Mistral: Mistral 5 Flash",
+   "tokens7d": 3820000000000,
+   "display": "3.82T tokens"
+  },
+  {
+   "name": "DeepSeek: DeepSeek Flash Latest",
+   "tokens7d": 3330000000000,
+   "display": "3.33T tokens"
   }
  ]
 }
